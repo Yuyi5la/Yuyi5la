@@ -9,7 +9,7 @@
 </a>
 
 </div> 
-## Hey, it's Ella 👋
+
  
 **Backend Developer • AI & Infrastructure • Full-Stack**
  
