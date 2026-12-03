@@ -1,7 +1,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="./banner.svg" alt="Hey, it's Ella - Backend Developer, AI and Infrastructure, Full-Stack" width="100%"/>
+  <img src="./banner-red.svg" alt="Hey, it's Ella - Backend Developer, AI and Infrastructure, Full-Stack" width="100%"/>
 </div>
 
 <a href="https://git.io/typing-svg">
