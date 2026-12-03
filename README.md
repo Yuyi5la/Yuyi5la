@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Hey%2C%20it's%20Ella%20%F0%9F%91%8B&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%80%A2%20AI%20%26%20Infrastructure%20%E2%80%A2%20Full-Stack&descAlignY=60&descSize=18" alt="Banner" width="100%"/>
+<div align="center">
+  <img src="./banner.svg" alt="Hey, it's Ella - Backend Developer, AI and Infrastructure, Full-Stack" width="100%"/>
+</div>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Building+Node.js+and+TypeScript+backends;Shipping+payment-integrated+web+apps;Building+AI+apps+with+local+and+cloud+LLMs;Linguistics+%2B+NLP+%2B+code" alt="Typing SVG" />
