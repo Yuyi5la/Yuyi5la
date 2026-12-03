@@ -1,43 +1,76 @@
-## Hey It's Ella...
-
-Backend Developer • AI/ML • Full stack 
-
+## Hey, it's Ella 👋
+ 
+**Backend Developer • AI & Infrastructure • Full-Stack**
+ 
+Based in Lagos, Nigeria 🇳🇬
+ 
+---
+ 
 ## 🧠 About Me
-
-- 👩‍💻 Software Developer focused on building clean, efficient systems  
-- ✨ Writing code (and bugs) since 2021  
-- 📚 Self-taught, constantly leveling up my skills  
-- 💡 Passionate about Python, JavaScript, AI  and solving real-world problems  
-- 🎯 Mission: Bringing web ideas to life 
-
+ 
+- 👩‍💻 Backend developer building Node.js/TypeScript REST APIs, secure role-based access, and PostgreSQL/MongoDB data layers
+- 🤖 AI and Infrastructure Engineer, building applications with local LLMs (Ollama) and cloud LLM APIs
+- 🛒 Shipped an e-commerce site with Next.js, Paystack payments and order emails
+- 🗣️ Linguistics graduate with an NLP background. I built a basic Igbo language model for my final-year project
+- ₿ Exploring how Bitcoin works under the hood with Bitcoin Core and regtest
+- 📚 Self-taught, constantly leveling up
+- 🎯 Mission: bringing ideas to life with clean, reliable systems
+ 
 ---
-
-## 🧰 Tools & Platforms
-
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-
----
-
+ 
 ## ⚒️ Tech Stack
-
-| JavaScript | Node.js | Python | MongoDB | Jupyter | Pandas |
-|------------|---------|--------|---------|---------|--------|
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="40"/> |
-
-| TensorFlow | HTML5 | CSS3 | VS Code |
-|------------|-------|------|---------|
-| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40"/> | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40"/> |
-
+ 
+**Languages:** &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="32" alt="TypeScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="32" alt="JavaScript"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="Python"/>
+ 
+**Backend:** &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="32" alt="Node.js"/>
+<img src="https://cdn.simpleicons.org/express/white#gh-dark-mode-only" height="32" alt="Express"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg#gh-light-mode-only" height="32" alt="Express"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="32" alt="Next.js"/>
+![tRPC](https://img.shields.io/badge/-tRPC-398CCB?style=flat-square&logo=trpc&logoColor=white)
+ 
+**Databases:** &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="32" alt="PostgreSQL"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="32" alt="MongoDB"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" height="32" alt="Prisma"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="32" alt="Supabase"/>
+ 
+**AI:** &nbsp;
+![Ollama](https://img.shields.io/badge/-Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+ 
+**DevOps & Tools:** &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="32" alt="Docker"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="32" alt="Linux"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="32" alt="Git"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="32" alt="Postman"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="32" alt="GitHub Actions"/>
+ 
+**Frontend:** &nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="32" alt="React"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="32" alt="Tailwind CSS"/>
+ 
+---
+ 
+## 🎓 Education & Certifications
+ 
+- 🎓 B.Sc. Linguistics, University of Benin (2024)
+- 🏅 Huawei Certified Specialist Associate: Presales Storage (2026)
+- 🏅 Supervised Machine Learning, Coursera (DeepLearning.AI / Stanford)
+ 
+---
+ 
 ## 🌍 Let's Connect
-  <a href="https://linkedin.com/in/emmanuella-ezinne-013a42249" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+ 
+<p>
+  <a href="https://linkedin.com/in/emmanuella-ofulue" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:zinneyemmy@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
-
+ 
